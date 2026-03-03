@@ -1,0 +1,45 @@
+header{
+    background-color:black;;
+    color:white;
+    padding: 50px;
+    text-align: center;
+}
+
+.search-container {
+    display:grid;
+    background-color: lightseagreen;
+    grid-template-columns: repeat(3, 1fr);
+    gap:50px;
+    padding: 50px;
+    text-align: center;
+    border-radius: 8px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.search-container img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position:center;
+}
+.card:hover {
+    background-color: lightblue;
+    transform: scale(1.05);
+}
+@media (min-width: 500px) {
+    .team-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .team-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .team-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
